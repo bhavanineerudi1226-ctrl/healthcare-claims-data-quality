@@ -1,0 +1,8 @@
+claim_id,patient_id,provider_id,service_date,amount,status
+C001,P001,V01,2026-02-01,100.00,approved
+C002,P002,V02,2026-02-02,75.50,pending
+C003,,V03,2026-02-03,80,approved
+C004,P004,bad-date,55,denied
+C004,P004,V04,2026-02-04,55,denied
+C005,P005,V05,2026-02-05,-20,approved
+C006,P006,V06,2026-02-06,not-number,pending
