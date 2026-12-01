@@ -1,12 +1,9 @@
-
 import pandas as pd
-
 from quality import find_issues, profile
 
 
 def test_claims_data_quality():
     df = pd.read_csv("claims.csv")
-
     metrics = profile(df)
     issues = find_issues(df)
 
